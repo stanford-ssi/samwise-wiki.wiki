@@ -15,3 +15,5 @@ Each subassembly has a two-digit code, ranging from 00 (tbd) to xx (tbd). Each p
 -Harnesses have the prefix for both of their parent subassemblies. The generic harness code is 500, and specific harnesses count up from 500. So the cables from Z+ to Pycubed would be 00-01-500 and 00-01-501.
 
 To track revisions, the revision number is placed after a slash at the end of the part number (e.g. 00-024/3 for rev 3 of the Z+ tray).
+
+A dictionary of subassembly and part codes will be added at some point trust.
