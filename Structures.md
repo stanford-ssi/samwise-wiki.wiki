@@ -14,4 +14,6 @@ This document gives instructions on installing Fusion and PrusaSlicer: https://d
 
 
 # Specifications
-Link to specifications
+This will include:
+* Metal bending documentation
+* Loctite and epoxy documentation
