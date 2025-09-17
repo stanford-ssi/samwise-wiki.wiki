@@ -6,6 +6,14 @@ Documentation coming soon!
 
 ## This is very preliminary, feel free to edit! All numbers linked to subassemblies or parts are hypothetical and stc
 
+**Open questions:**
+
+-How many digits do we need for each of these codes?
+
+-What method will we use to determine codes for each subassembly/part?
+
+-[probably some other things]
+
 <img width="571" height="224" alt="partno" src="https://github.com/user-attachments/assets/bff3bd18-8794-468b-8d58-25530d51205b" />
 
 _The general part number structure._
