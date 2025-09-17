@@ -6,6 +6,9 @@ Documentation coming soon!
 
 ## This is very preliminary, feel free to edit! All numbers linked to subassemblies or parts are hypothetical and stc
 
+<img width="571" height="224" alt="partno" src="https://github.com/user-attachments/assets/bff3bd18-8794-468b-8d58-25530d51205b" />
+_The general part number structure._
+
 Each subassembly has a two-digit code, ranging from 00 (tbd) to xx (tbd). Each part number begins with its subassembly code, then a three-digit code **(does av need more than 3 digits?)** that describes what part type it is.
 
 **A couple examples:**
