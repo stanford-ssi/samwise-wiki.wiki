@@ -7,6 +7,7 @@ Link GitHub, give general info on the team, put team leads & contact info here
 We will meet [meeting days and time] in ESIII room M200
 
 Team leads:
+
 Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu))
 
 Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu))
