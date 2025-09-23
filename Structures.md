@@ -4,13 +4,12 @@ Template:
 
 # Overview
 Link GitHub, give general info on the team, put team leads & contact info here
+
 We will meet [meeting days and time] in ESIII room M200
 
 Team leads:
 
-Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu))
-
-Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu))
+Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu)), Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu))
 
 # Onboarding Information
 [General onboarding doc](https://docs.google.com/document/d/1ai_nRvJfksv-S1pRZ7QsQSu9F_iglx0yjjWYa5dyff0/edit?usp=sharing)
