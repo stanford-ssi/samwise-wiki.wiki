@@ -1,4 +1,3 @@
-Documentation coming soon!
 # Overview
 
 **Team leads:** Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu)), Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu))
@@ -9,6 +8,8 @@ Issue tracking is managed in [this repo](https://github.com/stanford-ssi/samwise
 
 # Onboarding Information
 [General onboarding doc](https://docs.google.com/document/d/1ai_nRvJfksv-S1pRZ7QsQSu9F_iglx0yjjWYa5dyff0/edit?usp=sharing)
+
+[Background on onboarding projects](https://docs.google.com/document/d/1591IN3FDITXUJ-DEvpZOGs_VjMgp6VWSBVi684uzOYk/edit?tab=t.0)
 
 ## Software installation
 [This document](https://docs.google.com/document/d/1tGUKANNJdLY_iip-nCVobXUOPPj8SdI4gPb2X3lilnM/edit?tab=t.0#heading=h.42diqyobap61) gives instructions on installing Fusion and PrusaSlicer
