@@ -7,7 +7,7 @@
 Issue tracking is managed in [this repo](https://github.com/stanford-ssi/samwise-structures) and [this project](https://github.com/orgs/stanford-ssi/projects/14).
 
 # Onboarding Information
-[General onboarding doc](https://docs.google.com/document/d/1ai_nRvJfksv-S1pRZ7QsQSu9F_iglx0yjjWYa5dyff0/edit?usp=sharing)
+[General onboarding doc](https://docs.google.com/document/d/1ai_nRvJfksv-S1pRZ7QsQSu9F_iglx0yjjWYa5dyff0/edit?usp=sharing) (**read this first!**)
 
 [Background on onboarding projects](https://docs.google.com/document/d/1591IN3FDITXUJ-DEvpZOGs_VjMgp6VWSBVi684uzOYk/edit?tab=t.0)
 
