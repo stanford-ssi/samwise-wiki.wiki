@@ -1,8 +1,10 @@
 # Overview
 
+Welcome to Sats Structures! 
+
 **Team leads:** Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu)), Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu))
 
-**Meeting times:** We will meet [meeting days and time] in ESIII room M200. See the onboarding doc for instructions on getting ESIII access!
+**Meeting times:** We will meet at a date and time to be determined in ESIII room M200. See the onboarding doc for instructions on getting ESIII access!
 
 Issue tracking is managed in [this repo](https://github.com/stanford-ssi/samwise-structures) and [this project](https://github.com/orgs/stanford-ssi/projects/14).
 
