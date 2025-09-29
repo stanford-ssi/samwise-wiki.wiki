@@ -20,4 +20,4 @@ Issue tracking is managed in [this repo](https://github.com/stanford-ssi/samwise
 
 # Specifications
 * [Sheet metal documentation](https://docs.google.com/document/d/1P5k_MxXN5R1ulukjl599fWbcO2ba516wxNx2myw7vCU/edit?tab=t.0)
-* [Adhesive documentation](https://docs.google.com/document/d/17gH5Knrv_DuMWi0alS9ZQuY6AKKuf6ki005n8qNzr9g/edit?tab=t.0)
+* [Adhesive documentation](https://docs.google.com/document/d/17gH5Knrv_DuMWi0alS9ZQuY6AKKuf6ki005n8qNzr9g/edit?tab=t.0) (under construction)
