@@ -14,7 +14,7 @@ Documentation coming soon!
 
 -[probably some other things]
 
-<img width="571" height="224" alt="partno" src="https://github.com/user-attachments/assets/bff3bd18-8794-468b-8d58-25530d51205b" />
+<img width="585" height="223" alt="partno(1)" src="https://github.com/user-attachments/assets/6e6c2f99-d456-430d-94de-0ca084717c6c" />
 
 _The general part number structure._
 
