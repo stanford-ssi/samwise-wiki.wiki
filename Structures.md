@@ -1,8 +1,8 @@
 # Overview
 
-Welcome to Sats Structures! 
+Welcome to Sats Structures! We construct the mechanical elements of the satellite, manage prototyping and assembly, and create structures to help other teams when needed. 
 
-**Team leads:** Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu)), Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu))
+**Team leads:** Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu)), Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu)). Slack (preferred) or email us with any questions!
 
 **Meeting times:** We will meet at a date and time to be determined in ESIII room M200. See the onboarding doc for instructions on getting ESIII access!
 
