@@ -18,7 +18,7 @@ Documentation coming soon!
 
 _The general part number structure._
 
-Each subassembly has a two-digit code, ranging from 00 (tbd) to xx (tbd). Each part number begins with its subassembly code, then a three-digit code **(does av need more than 3 digits?)** that describes what part type it is.
+Each subassembly has a two-digit code, ranging from 00 (tbd) to xx (tbd). (Or use letters? e.g. PY for pycubed) Each part number begins with its subassembly code, then a three-digit code **(does av need more than 3 digits?)** that describes what part type it is.
 
 **A couple examples:**
 
