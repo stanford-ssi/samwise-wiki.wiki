@@ -1,14 +1,17 @@
 # ADCS BOARD
 *Documentation coming soon!!*
-## [ADCS KiCAD REPO](https://github.com/stanford-ssi/samwise-avionics/tree/main/ADCS/ADCS-v1-samwise)
+
+[ADCS KiCAD REPO](https://github.com/stanford-ssi/samwise-avionics/tree/main/ADCS/ADCS-v1-samwise)
+[ADCS FLIGHT CODE REPO](https://github.com/stanford-ssi/samwise-adcs-flight)
+[ADCS SIM CODE REPO](https://github.com/stanford-ssi/samwise-adcs-sims)
 
 # MOTOR BOARD!!!
 
 Status: *Almost there!!!*
 
-## [MOTOR KiCAD REPO](https://github.com/stanford-ssi/samwise-avionics/tree/main/ADCS/ADCS-motors-v1-samwise)
+[MOTOR KiCAD REPO](https://github.com/stanford-ssi/samwise-avionics/tree/main/ADCS/ADCS-motors-v1-samwise)
 
-## [CODE REPO](https://github.com/stanford-ssi/samwise-adcs-motor-flight)
+[MOTOR CODE REPO](https://github.com/stanford-ssi/samwise-adcs-motor-flight)
 
 ## Status Update
 [KiCAD schematic walk through](https://docs.google.com/presentation/d/1c9or3_fgI7vBoMEQzvxW9jzoKhE1ZXNT91nMuf13ZaE/edit?usp=sharing)
