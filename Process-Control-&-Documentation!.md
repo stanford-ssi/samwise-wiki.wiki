@@ -4,7 +4,7 @@ Documentation coming soon!
 
 # Part Number Documentation
 
-<img width="731" height="224" alt="partno(2)" src="https://github.com/user-attachments/assets/989fc555-b109-40cc-be9a-8680e062c326" />
+<img width="731" height="224" alt="partno(3)" src="https://github.com/user-attachments/assets/e62b9374-6149-466d-b3ba-58f92e1be522" />
 
 _The general part number structure._
 
