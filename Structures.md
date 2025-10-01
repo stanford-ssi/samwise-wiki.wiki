@@ -16,8 +16,8 @@ Issue tracking is managed in [this repo](https://github.com/stanford-ssi/samwise
 ## Software installation
 [This document](https://docs.google.com/document/d/1tGUKANNJdLY_iip-nCVobXUOPPj8SdI4gPb2X3lilnM/edit?tab=t.0#heading=h.42diqyobap61) gives instructions on installing Fusion and PrusaSlicer.
 
-
+[Here](https://gmail1087914.autodesk360.com/g/projects/20220925560272826/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uUmRxM2ZEXzRRSEtNTWJfdG1hUjdjZw==/fpV2) is the link to our Fusion drive, where the CAD for the satellite is stored.
 
 # Specifications
 * [Sheet metal documentation](https://docs.google.com/document/d/1P5k_MxXN5R1ulukjl599fWbcO2ba516wxNx2myw7vCU/edit?tab=t.0)
-* [Adhesive documentation](https://docs.google.com/document/d/17gH5Knrv_DuMWi0alS9ZQuY6AKKuf6ki005n8qNzr9g/edit?tab=t.0) (under construction)
+* [Adhesive documentation](https://docs.google.com/document/d/17gH5Knrv_DuMWi0alS9ZQuY6AKKuf6ki005n8qNzr9g/edit?tab=t.0) (will be developed throughout the quarter!)
