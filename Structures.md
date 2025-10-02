@@ -4,7 +4,7 @@ Welcome to Sats Structures! We construct the mechanical elements of the satellit
 
 **Team leads:** Nate Jones ([najones1@stanford.edu](mailto:najones1@stanford.edu)), Lisa Zhang ([lisa1215@stanford.edu](mailto:lisa1215@stanford.edu)). Slack (preferred) or email us with any questions!
 
-**Meeting times:** We will meet at a date and time to be determined in ESIII room M200. See the onboarding doc for instructions on getting ESIII access!
+**Meeting times:** We will meet Wednesdays at 7:30 pm in ESIII room M200. We can adjust this time later depending on your availability! See the onboarding doc for instructions on getting ESIII access!
 
 Issue tracking is managed in [this repo](https://github.com/stanford-ssi/samwise-structures) and [this project](https://github.com/orgs/stanford-ssi/projects/14).
 
