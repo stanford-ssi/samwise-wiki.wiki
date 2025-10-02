@@ -1,1 +1,1 @@
-Documentation coming soon!
+Making sure your satellite is legal!
