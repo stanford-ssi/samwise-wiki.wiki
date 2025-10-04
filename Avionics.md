@@ -1,12 +1,14 @@
 # Welcome!
 
-Hey y'all, welcome to AV! We mess around with custom PCBs for Samwise, from Kicad design and assembly through bring-up and integration. 
+Hey y'all, welcome to AV! We mess around with custom PCBs for SAMWISE, from Kicad design and assembly through bring-up and integration. 
 [AV Repo](https://github.com/stanford-ssi/samwise-avionics/tree/main)
 
 **Team leads:** Amitha Mandava (amithanm@stanford.edu), Amy Zheng (amyzheng@stanford.edu), River Dowdy (rivdowdy@stanford.edu). Feel free to shoot us a message in Slack!
 
 **Meeting times:** Tuesdays 7:30 PM in ESIII (may be adjusted based on member availability) in addition to Satsurdays. If you don't have ESIII access yet, use the doorbell in Slack.
 Fill out [this when2meet](https://www.when2meet.com/?32776687-5iwRJ)!
+
+Come to our first meeting of the quarter this Tuesday (10/7/25) to learn about SAMWISE boards, current/upcoming projects, and to get going with onboarding!
 
 # Setup
 Make sure you have Kicad v9 set up!
