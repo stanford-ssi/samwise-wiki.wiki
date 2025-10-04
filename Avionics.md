@@ -16,6 +16,7 @@ Make sure you have Kicad v9 set up!
 * [Github Setup Guide](https://drive.google.com/file/d/1LLxcQKdZHdhNtqXIEN4j7fQ6F8rudXy5/view)
 
 # Resources
+Ask us if you have any questions/are looking for more resources!
 ## Design and Bring-Up
 Here are helpful documents to refer to. Feel free to skim them when you start the onboarding process, and take a closer look at them while you work on design, assembly, and bring-up.
 1. [How to design a PCB](https://docs.google.com/document/d/1V-z7kMZwy1EiDEulshO3DmDU0FFsLtOJbQuVyYRjERE/edit?tab=t.0)
