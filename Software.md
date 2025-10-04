@@ -14,6 +14,8 @@ Main repository: [stanford-ssi/samwise-flight-software](https://github.com/stanf
 
 This will be our main [readme](https://github.com/stanford-ssi/samwise-flight-software/blob/main/src/README.md). It contains a good high level overview of how the code is managed for the flight software.
 
+At your own risk (generated wiki): https://deepwiki.com/stanford-ssi/samwise-flight-software
+
 # Setup
 
 Follow part 0 of this guide right [here](https://github.com/stanford-ssi/samwise-flight-software/blob/main/docs/ONBOARDING.md) to get you setup with installing toolchains. After doing so, run ./configure.sh on the root directory of our flight repository.
