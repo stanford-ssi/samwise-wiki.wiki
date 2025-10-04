@@ -27,3 +27,6 @@ Here are helpful documents to refer to. Feel free to skim them when you start th
 
 ## Integration
 * [Harnessing](https://docs.google.com/document/d/1ItWO3eR7cJc1KcAc_T0EYlxi-iqw-zrcyr0ukEID1CI/edit?tab=t.0#heading=h.gkiyaklgf47)
+
+## Study
+* [General resources/links](https://docs.google.com/document/d/10KZxsyBnYOpCm7BaSqnljhsqT1qC8tyUZU91XhllTy8/edit?tab=t.0)
