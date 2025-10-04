@@ -12,7 +12,7 @@ Main repository: [stanford-ssi/samwise-flight-software](https://github.com/stanf
 
 # Software Overview
 
-This will be our main[readme](https://github.com/stanford-ssi/samwise-flight-software/blob/main/src/README.md). It contains a good high level overview of how the code is managed for the flight software.
+This will be our main [readme](https://github.com/stanford-ssi/samwise-flight-software/blob/main/src/README.md). It contains a good high level overview of how the code is managed for the flight software.
 
 # Setup
 
