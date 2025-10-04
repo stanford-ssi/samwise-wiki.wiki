@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome ✧˖°
 
 Hey y'all, welcome to AV! We mess around with custom PCBs for SAMWISE, from Kicad design and assembly through bring-up and integration. 
 [AV Repo](https://github.com/stanford-ssi/samwise-avionics/tree/main)
