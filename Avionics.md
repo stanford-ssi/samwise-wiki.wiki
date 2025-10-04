@@ -8,7 +8,7 @@ Hey y'all, welcome to AV! We mess around with custom PCBs for SAMWISE, from Kica
 **Meeting times:** Tuesdays 7:30 PM in ESIII (may be adjusted based on member availability) in addition to Satsurdays. If you don't have ESIII access yet, use the doorbell in Slack.
 Fill out [this when2meet](https://www.when2meet.com/?32776687-5iwRJ)!
 
-Come to our first meeting of the quarter this Tuesday (10/7/25) to learn about SAMWISE boards, current/upcoming projects, and to get going with onboarding!
+_Come to our first meeting of the quarter this Tuesday (10/7/25) to learn about SAMWISE boards, current/upcoming projects, and to get going with onboarding!_
 
 # Setup
 Make sure you have Kicad v9 set up!
