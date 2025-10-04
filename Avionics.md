@@ -4,7 +4,8 @@ Hey y'all, welcome to AV! We mess around with custom PCBs for Samwise, from Kica
 
 **Team leads:** Amitha Mandava (amithanm@stanford.edu), Amy Zheng (amyzheng@stanford.edu), River Dowdy (rivdowdy@stanford.edu). Feel free to shoot us a message in Slack!
 
-**Meeting times:** Tuesdays 7:30 PM in ESIII (may be adjusted based on member availability) in addition to Satsurdays. If you don't have ESIII access yet, use the doorbell in Slack. 
+**Meeting times:** Tuesdays 7:30 PM in ESIII (may be adjusted based on member availability) in addition to Satsurdays. If you don't have ESIII access yet, use the doorbell in Slack.
+Fill out [this when2meet](https://www.when2meet.com/?32776687-5iwRJ)
 
 # Setup
 Make sure you have Kicad v9 set up!
