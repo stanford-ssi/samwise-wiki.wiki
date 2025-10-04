@@ -1,6 +1,6 @@
 # Welcome!
 
-Hey y'all, welcome to AV (avionics)! We mess around with custom PCBs for Samwise, from Kicad design and assembly through bring-up and integration. 
+Hey y'all, welcome to AV! We mess around with custom PCBs for Samwise, from Kicad design and assembly through bring-up and integration. 
 
 **Team leads:** Amitha Mandava (amithanm@stanford.edu), Amy Zheng (amyzheng@stanford.edu), River Dowdy (rivdowdy@stanford.edu). Feel free to shoot us a message in Slack!
 
