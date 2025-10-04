@@ -22,5 +22,5 @@ Follow part 0 of this guide right [here](https://github.com/stanford-ssi/samwise
 
 ## Resources
 Here are some helpful resources to refer to when building and pushing code onto the satellite.
-[Building from source](https://github.com/stanford-ssi/samwise-flight-software/blob/main/src/README.md#building-from-source)
-[Pushing binary into satellite](https://github.com/stanford-ssi/samwise-flight-software/blob/main/docs/installing-software.md)
+1. [Building from source](https://github.com/stanford-ssi/samwise-flight-software/blob/main/src/README.md#building-from-source)
+2. [Pushing binary into satellite](https://github.com/stanford-ssi/samwise-flight-software/blob/main/docs/installing-software.md)
