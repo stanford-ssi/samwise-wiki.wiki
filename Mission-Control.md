@@ -8,4 +8,6 @@ Welcome to the Satellite Mission Control Page! We create the infrastructure to c
 
 This will be our main [repo](https://github.com/stanford-ssi/samwise-ground-software).
 
-Onboarding Doc is [here](https://github.com/stanford-ssi/samwise-ground-software/blob/main/docs/ONBOARDING.md) 
+
+# Onboarding 😃 
+Onboarding Doc is [here](https://github.com/stanford-ssi/samwise-ground-software/blob/main/docs/ONBOARDING.md). Be sure to read it but we will be going over some of it during onboarding meetings. 
